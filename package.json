@@ -1,0 +1,1 @@
+{"description":"Popu video agent ka free cloud server — prompts + ElevenLabs voice","engines":{"node":">=18"},"main":"server.js","name":"popu-cloud","scripts":{"start":"node server.js"},"version":"1.0.0"}
